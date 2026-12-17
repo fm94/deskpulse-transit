@@ -1,0 +1,6 @@
+build/
+.arduino15/
+arduino/
+.DS_Store
+*.pyc
+__pycache__/
